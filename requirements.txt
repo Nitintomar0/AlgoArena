@@ -1,0 +1,12 @@
+streamlit
+pandas
+python-docx
+pypdf
+sentence-transformers
+faiss-cpu
+numpy
+torch
+transformers
+scikit-learn
+rank_bm25
+langchain
